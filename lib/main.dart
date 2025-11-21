@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:latihan_widget_card/pages/page_card_01.dart';
-import 'package:latihan_widget_card/pages/page_card_1.dart';
 
 void main() {
   runApp(MyApp());
