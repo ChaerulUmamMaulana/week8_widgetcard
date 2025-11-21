@@ -1,22 +1,24 @@
 import 'package:flutter/material.dart';
+import 'package:latihan_widget_card/pages/page_card_01.dart';
 import 'package:latihan_widget_card/pages/page_card_1.dart';
 
 void main() {
   runApp(MyApp());
 }
+
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: "1123150132, chaerul umam maulana",
+      title: "Latihan Card",
       theme: ThemeData(
         useMaterial3: true,
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepOrange)
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepOrange),
       ),
-      home: PageCard1(),
-      debugShowCheckedModeBanner: ,
+      home: PageCard01(),
+      debugShowCheckedModeBanner: false,
     );
   }
 }
