@@ -90,8 +90,26 @@ class PageCard01 extends StatelessWidget {
                           ),
                           textAlign: TextAlign.justify,
                         ),
-                        
                       ],
+                    ),
+                  ),
+                ),
+                SizedBox(height: 10),
+                Card(
+                  elevation: 8,
+                  shadowColor: Colors.red,
+                  clipBehavior: Clip.antiAlias,
+                  child: Container(
+                    decoration: BoxDecoration(
+                      gradient: LinearGradient(
+                        begin: Alignment.topRight,
+                        end: Alignment.bottomLeft,
+                        colors: [Colors.blue, Colors.red],
+                      ),
+                    ),
+                    child: Text(
+                      "Chaerul Umam Maulana",
+                      style: TextStyle(fontSize: 20.0),
                     ),
                   ),
                 ),
